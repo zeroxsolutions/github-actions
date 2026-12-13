@@ -86,7 +86,7 @@ runs:
     # save collides with another job saving the same key. A GitHub-hosted runner starts empty
     # and keeps the cache.
     - name: Install the toolchain
-      uses: jdx/mise-action@b44d12e7d0d8ee7461bb893e1b1993500433185b # v5.2.7
+      uses: jdx/mise-action@138657d3802327733c2c415677eb495ff96a46ca # v5.6.0
       with:
         version: 2026.8.9
         cache: ${{ runner.environment != 'self-hosted' }}
